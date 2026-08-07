@@ -1,0 +1,8 @@
+{
+  "name": "kusical",
+  "private": true,
+  "scripts": {
+    "build": ".\\gradlew assembleUniversalFossDebug",
+    "dev": ".\\gradlew assembleUniversalFossDebug"
+  }
+}
