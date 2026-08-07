@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Kusical-new.png" alt="Kusical Music logo" width="120" />
+<img src="assets/logo.png" alt="Kusical Music logo" width="120" />
 
 # Kusical Music
 
